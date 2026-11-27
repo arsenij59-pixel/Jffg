@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>АкваМойка — современная автомойка в вашем городе</title>
+  <meta name="description" content="Быстрая и качественная автомойка: экспресс-мойка, комплекс, детейлинг и химчистка салона. Онлайн-запись, честные цены, экологичные средства." />
+  <meta name="keywords" content="автомойка, мойка авто рядом, химчистка салона, детейлинг, автомойка + город" />
+  <meta property="og:title" content="АкваМойка — современная автомойка" />
+  <meta property="og:description" content="Быстрая и качественная автомойка с онлайн-записью." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ШАПКА -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo">
+        <span class="logo__mark">💧</span>
+        <span class="logo__text">Аква<strong>Мойка</strong></span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#services">Услуги</a>
+        <a href="#calc">Калькулятор</a>
+        <a href="#promo">Акции</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+79000000000" class="header__phone">+7 (900) 000-00-00</a>
+        <a href="#booking" class="btn btn--accent">Записаться</a>
+        <button class="burger" id="burger" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="container hero__inner">
+      <h1 class="hero__title">Чистота вашего авто —<br />за 15 минут</h1>
+      <p class="hero__subtitle">Современное оборудование, экологичные средства и онлайн-запись без ожидания.</p>
+      <div class="hero__actions">
+        <a href="#booking" class="btn btn--accent btn--lg">Записаться онлайн</a>
+        <a href="#services" class="btn btn--ghost btn--lg">Услуги и цены</a>
+      </div>
+      <ul class="hero__badges">
+        <li>✔ Без очередей</li>
+        <li>✔ Работаем 24/7</li>
+        <li>✔ Гарантия качества</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ПРЕИМУЩЕСТВА -->
+  <section class="section" id="advantages">
+    <div class="container">
+      <h2 class="section__title">Почему выбирают нас</h2>
+      <div class="grid grid--3">
+        <div class="card card--feature">
+          <div class="feature__icon">⚡</div>
+          <h3>Скорость</h3>
+          <p>Экспресс-мойка за 15 минут — не отвлекайтесь от дел.</p>
+        </div>
+        <div class="card card--feature">
+          <div class="feature__icon">🎯</div>
+          <h3>Качество</h3>
+          <p>Опытные мастера и контроль на каждом этапе мойки.</p>
+        </div>
+        <div class="card card--feature">
+          <div class="feature__icon">🌿</div>
+          <h3>Эко-средства</h3>
+          <p>Безопасны для ЛКП и окружающей среды.</p>
+        </div>
+        <div class="card card--feature">
+          <div class="feature__icon">💳</div>
+          <h3>Честные цены</h3>
+          <p>Прайс без скрытых доплат. Оплата картой или наличными.</p>
+        </div>
+        <div class="card card--feature">
+          <div class="feature__icon">🛠️</div>
+          <h3>Оборудование</h3>
+          <p>Профессиональные аппараты высокого давления и пылесосы.</p>
+        </div>
+        <div class="card card--feature">
+          <div class="feature__icon">📅</div>
+          <h3>Онлайн-запись</h3>
+          <p>Забронируйте удобное время за 30 секунд.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- УСЛУГИ -->
+  <section class="section section--tinted" id="services">
+    <div class="container">
+      <h2 class="section__title">Услуги и цены</h2>
+      <p class="section__subtitle">Ориентировочные цены для седана. Точную стоимость смотрите в калькуляторе.</p>
+      <div class="grid grid--3">
+        <article class="card card--service">
+          <div class="service__head">
+            <h3>Экспресс-мойка</h3>
+            <span class="service__price">от 400 ₽</span>
+          </div>
+          <ul class="list">
+            <li>Кузов снаружи</li>
+            <li>Сушка</li>
+            <li>15 минут</li>
+          </ul>
+          <a href="#booking" class="btn btn--accent btn--block">Записаться</a>
+        </article>
+
+        <article class="card card--service card--popular">
+          <span class="badge-popular">Хит</span>
+          <div class="service__head">
+            <h3>Комплексная мойка</h3>
+            <span class="service__price">от 800 ₽</span>
+          </div>
+          <ul class="list">
+            <li>Кузов + коврики</li>
+            <li>Пылесос салона</li>
+            <li>Чистка стёкол</li>
+            <li>Чернение резины</li>
+          </ul>
+          <a href="#booking" class="btn btn--accent btn--block">Записаться</a>
+        </article>
+
+        <article class="card card--service">
+          <div class="service__head">
+            <h3>Детейлинг</h3>
+            <span class="service__price">от 2 500 ₽</span>
+          </div>
+          <ul class="list">
+            <li>Химчистка салона</li>
+            <li>Полировка</li>
+            <li>Защитное покрытие</li>
+          </ul>
+          <a href="#booking" class="btn btn--accent btn--block">Записаться</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- КАЛЬКУЛЯТОР -->
+  <section class="section" id="calc">
+    <div class="container">
+      <h2 class="section__title">Калькулятор стоимости</h2>
+      <div class="calc card">
+        <div class="calc__field">
+          <label for="calc-car">Тип авто</label>
+          <select id="calc-car">
+            <option value="1">Седан / хэтчбек</option>
+            <option value="1.2">Кроссовер</option>
+            <option value="1.4">Внедорожник</option>
+            <option value="1.6">Микроавтобус</option>
+          </select>
+        </div>
+        <div class="calc__field">
+          <label for="calc-service">Услуга</label>
+          <select id="calc-service">
+            <option value="400">Экспресс-мойка</option>
+            <option value="800">Комплексная мойка</option>
+            <option value="2500">Детейлинг</option>
+          </select>
+        </div>
+        <div class="calc__result">
+          <span>Итого:</span>
+          <strong id="calc-total">400 ₽</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- АКЦИИ -->
+  <section class="section section--tinted" id="promo">
+    <div class="container">
+      <h2 class="section__title">Акции и скидки</h2>
+      <div class="grid grid--3">
+        <div class="promo-card promo-card--1">
+          <h3>-20% на первый визит</h3>
+          <p>Скидка на любую услугу для новых клиентов.</p>
+        </div>
+        <div class="promo-card promo-card--2">
+          <h3>Абонемент 5 моек</h3>
+          <p>Пятая мойка в подарок при покупке абонемента.</p>
+        </div>
+        <div class="promo-card promo-card--3">
+          <h3>Утро выходного дня</h3>
+          <p>Скидка 15% на мойку до 10:00 в субботу и воскресенье.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ОТЗЫВЫ -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <h2 class="section__title">Отзывы клиентов</h2>
+      <div class="slider" id="slider">
+        <button class="slider__btn slider__btn--prev" id="prev" aria-label="Назад">‹</button>
+        <div class="slider__track" id="track">
+          <div class="slide">
+            <p>«Записался онлайн, приехал — сразу приняли. Машина блестит, 20 минут и готово!»</p>
+            <span>— Александр, седан</span>
+          </div>
+          <div class="slide">
+            <p>«Делал химчистку салона — результат превзошёл ожидания. Салон как новый.»</p>
+            <span>— Марина, кроссовер</span>
+          </div>
+          <div class="slide">
+            <p>«Работают круглосуточно — очень удобно после дальней дороги.»</p>
+            <span>— Дмитрий, внедорожник</span>
+          </div>
+        </div>
+        <button class="slider__btn slider__btn--next" id="next" aria-label="Вперёд">›</button>
+        <div class="slider__dots" id="dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- О НАС -->
+  <section class="section section--tinted" id="about">
+    <div class="container">
+      <h2 class="section__title">О нас</h2>
+      <div class="about">
+        <div class="about__text">
+          <p>Мы — команда профессионалов с 8-летним опытом. Используем современное оборудование и сертифицированные эко-средства.</p>
+          <ul class="list list--check">
+            <li>Сертифицированные моющие средства</li>
+            <li>Регулярное обслуживание оборудования</li>
+            <li>Обученный персонал</li>
+          </ul>
+        </div>
+        <div class="about__media">
+          <div class="about__photo">Фото команды / оборудования</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ЗАПИСЬ -->
+  <section class="section" id="booking">
+    <div class="container">
+      <h2 class="section__title">Онлайн-запись</h2>
+      <p class="section__subtitle">Заполните форму — мы перезвоним и подтвердим время.</p>
+      <form class="form" id="bookingForm" novalidate>
+        <div class="form__row">
+          <label>Ваше имя
+            <input type="text" name="name" required placeholder="Иван" />
+          </label>
+          <label>Телефон
+            <input type="tel" name="phone" required placeholder="+7 (___) ___-__-__" />
+          </label>
+        </div>
+        <div class="form__row">
+          <label>Услуга
+            <select name="service" required>
+              <option value="">— выберите —</option>
+              <option>Экспресс-мойка</option>
+              <option>Комплексная мойка</option>
+              <option>Детейлинг</option>
+            </select>
+          </label>
+          <label>Тип авто
+            <select name="car" required>
+              <option value="">— выберите —</option>
+              <option>Седан / хэтчбек</option>
+              <option>Кроссовер</option>
+              <option>Внедорожник</option>
+              <option>Микроавтобус</option>
+            </select>
+          </label>
+        </div>
+        <div class="form__row">
+          <label>Дата
+            <input type="date" name="date" required />
+          </label>
+          <label>Время
+            <input type="time" name="time" required />
+          </label>
+        </div>
+        <button type="submit" class="btn btn--accent btn--lg btn--block">Записаться</button>
+        <p class="form__note" id="formNote" hidden>Спасибо! Мы перезвоним для подтверждения.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- КОНТАКТЫ -->
+  <section class="section section--tinted" id="contacts">
+    <div class="container">
+      <h2 class="section__title">Как нас найти</h2>
+      <div class="contacts">
+        <div class="contacts__info">
+          <p><strong>Адрес:</strong> г. Вашгород, ул. Примерная, 1</p>
+          <p><strong>Режим работы:</strong> круглосуточно, 7 дней в неделю</p>
+          <p><strong>Телефон:</strong> <a href="tel:+79000000000">+7 (900) 000-00-00</a></p>
+          <p><strong>Мессенджеры:</strong>
+            <a href="https://wa.me/79000000000" target="_blank" rel="noopener">WhatsApp</a> ·
+            <a href="https://t.me/aquawash" target="_blank" rel="noopener">Telegram</a>
+          </p>
+        </div>
+        <div class="contacts__map">
+          <iframe
+            title="Карта"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=37.6%2C55.75%2C37.62%2C55.76&layer=mapnik&marker=55.7558,37.6173"
+            loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ФУТЕР -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <div class="logo">
+          <span class="logo__mark">💧</span>
+          <span class="logo__text">Аква<strong>Мойка</strong></span>
+        </div>
+        <p class="footer__copy">© <span id="year"></span> АкваМойка. Все права защищены.</p>
+      </div>
+      <div>
+        <p><strong>Соцсети</strong></p>
+        <p>
+          <a href="#" target="_blank" rel="noopener">VK</a> ·
+          <a href="#" target="_blank" rel="noopener">Instagram</a> ·
+          <a href="#" target="_blank" rel="noopener">Telegram</a>
+        </p>
+      </div>
+      <div>
+        <p><strong>Реквизиты</strong></p>
+        <p>ИП Иванов И.И.<br />ИНН 000000000000</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Кнопка «Позвонить» для мобильных -->
+  <a href="tel:+79000000000" class="call-fab" aria-label="Позвонить">📞</a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
